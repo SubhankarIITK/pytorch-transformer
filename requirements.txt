@@ -1,0 +1,7 @@
+torch
+torchvision
+torchaudio
+numpy
+tqdm
+regex
+matplotlib
